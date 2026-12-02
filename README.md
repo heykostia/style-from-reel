@@ -29,7 +29,7 @@ Install:
 
 Or with git:
 ```
-git clone https://github.com/<your-username>/style-from-reel.git
+git clone https://github.com/heykostia/style-from-reel.git
 ```
 then copy `style-from-reel/style-from-reel` into the skills folder as above.
 
@@ -70,3 +70,6 @@ You can also run the measuring script on its own:
 ```
 python style-from-reel/scripts/analyze.py my-reference.mp4 --out work
 ```
+
+## Credits
+Built with [Claude Code](https://claude.com/claude-code).
